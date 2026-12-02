@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наш дом 77/2 | Главная</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; color: #333; margin: 0; background-color: #f4f7f6; font-size: 16px; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; }
+        
+        /* Шапка */
+        .header { text-align: center; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #eee; }
+        .header h1 { font-size: 24px; color: #1a252f; margin: 0 0 5px 0; }
+        .header p { color: #7f8c8d; font-size: 15px; margin: 0; }
+        
+        /* Приветствие */
+        .welcome-text { font-size: 16px; color: #333; margin-bottom: 25px; text-align: justify; }
+        
+        /* Новость */
+        .news-card { background: #f4fbf7; border: 2px solid #27ae60; border-radius: 14px; padding: 20px; margin-bottom: 25px; }
+        .news-tag { display: inline-block; background: #27ae60; color: #fff; font-size: 12px; font-weight: bold; padding: 4px 10px; border-radius: 20px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .news-card h2 { font-size: 20px; color: #1a252f; margin: 0 0 10px 0; }
+        .news-card p { font-size: 15px; color: #444; margin-bottom: 20px; text-align: justify; }
+        
+        /* Сетка кнопок */
+        .btn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .btn-link { 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            text-align: center;
+            background: #fff; 
+            color: #1a252f; 
+            border: 1px solid #ccc; 
+            padding: 12px 10px; 
+            border-radius: 8px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+        .btn-link:hover { border-color: #27ae60; color: #27ae60; background: #f4fbf7; }
+        
+        /* Подпись */
+        .footer { text-align: center; font-size: 13px; color: #7f8c8d; margin-top: 40px; line-height: 1.5; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>Наш дом 77/2</h1>
+        <p>Ленинский проспект, д. 77, корпус 2</p>
+    </div>
+
+    <div class="welcome-text">
+        Добро пожаловать на официальный сайт жителей нашего дома! 
+        Здесь мы публикуем важные новости, голосования и полезную информацию для комфортной жизни.
+    </div>
+
+    <!-- НОВОСТЬ -->
+    <div class="news-card">
+        <span class="news-tag">Важная новость</span>
+        <h2>🚧 Установка шлагбаума</h2>
+        <p>Проект прошел общее собрание собственников, определен оператор, и мы переходим к этапу сбора средств и установки. Выберите нужный раздел ниже, чтобы узнать подробности.</p>
+        
+        <div class="btn-grid">
+            <a href="shlag_about.html" class="btn-link">ℹ️ Общая информация</a>
+            <a href="shlag_paying.html" class="btn-link">💳 Как оплатить?</a>
+            <a href="shlag_using.html" class="btn-link">📱 Как пользоваться</a>
+            <a href="shlag_access.html" class="btn-link">📝 Оформить доступ</a>
+        </div>
+    </div>
+
+    <div class="footer">
+        Сайт создан и поддерживается инициативными жителями дома.<br>
+        По вопросам работы сайта: кв. 239
+    </div>
+
+</div>
+</body>
+</html>
