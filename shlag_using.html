@@ -3,24 +3,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Как пользоваться | Наш дом 77/2</title>
+    <title>Как пользоваться шлагбаумом | Наш дом 77/2</title>
     <style>
+        /* ---------- Базовые стили ---------- */
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; color: #333; margin: 0; background-color: #f4f7f6; font-size: 16px; }
         .container { max-width: 600px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; }
+        
         .back-link { display: inline-block; margin-bottom: 20px; color: #7f8c8d; text-decoration: none; font-size: 15px; font-weight: bold; }
         .back-link:hover { color: #27ae60; }
-        h1 { font-size: 22px; color: #1a252f; margin-bottom: 20px; border-bottom: 2px solid #27ae60; padding-bottom: 10px; }
-        .placeholder { background: #f9f9f9; padding: 20px; border-radius: 10px; border: 1px dashed #ccc; color: #666; text-align: center; }
+        
+        h1 { font-size: 22px; color: #1a252f; margin-bottom: 20px; text-align: center; line-height: 1.3; }
+        h2 { font-size: 20px; color: #1a252f; margin: 30px 0 15px 0; border-bottom: 2px solid #27ae60; padding-bottom: 8px; }
+        
+        p { margin-bottom: 12px; text-align: justify; }
+        
+        /* Дисклеймеры */
+        .warning-note {
+            background: #ffebee;
+            border-left: 5px solid #c62828;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-size: 15px;
+            font-weight: 500;
+            text-align: justify;
+        }
+        .info-note {
+            background: #e8f4f8;
+            border-left: 5px solid #2980b9;
+            color: #1a252f;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        /* --- Блок пошаговой инструкции (схема) --- */
+        .step-container { display: flex; flex-direction: column; gap: 15px; margin: 20px 0; }
+        .step-item { display: flex; gap: 12px; background: #f9f9f9; border: 1px solid #e0e0e0; border-radius: 10px; padding: 15px; }
+        .step-num { flex-shrink: 0; width: 32px; height: 32px; background: #27ae60; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 16px; }
+        .step-text { flex: 1; font-size: 15px; }
+        .step-text b { color: #1a252f; }
+        
+        /* Карточки методов оплатившим */
+        .method-grid { display: grid; grid-template-columns: 1fr; gap: 15px; margin-top: 20px; }
+        .method-card { background: #fff; border: 1px solid #27ae60; border-radius: 10px; padding: 15px; }
+        .method-card h3 { font-size: 17px; color: #27ae60; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px; }
+        .method-card p { font-size: 14px; color: #444; margin: 0; }
+        
+        /* Заглушки для QR-кодов */
+        .qr-placeholder { display: flex; gap: 10px; margin-top: 15px; }
+        .qr-box { flex: 1; height: 60px; background: #eee; border: 2px dashed #ccc; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #999; text-align: center; font-weight: bold; }
+
+        /* Ссылки */
+        a.link { color: #27ae60; font-weight: bold; text-decoration: none; }
+        a.link:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
 <div class="container">
     <a href="alt_index.html" class="back-link">← На главную</a>
-    <h1>Как пользоваться шлагбаумом</h1>
     
-    <div class="placeholder">
-        Здесь будут инструкции: как открыть через приложение, как заказать пропуск для гостей, как проехать спецслужбам.
+    <h1>Как поднять шлагбаум для проезда?</h1>
+
+    <div class="warning-note">
+        ⚠️ <b>ВАЖНО:</b> Открыть шлагбаум НЕВОЗМОЖНО, если номер телефона не включен в базу доступа. Это сделано для пресечения заезда на территорию посторонних лиц.
+        <br><br>
+        Собственник (житель) единожды регистрирует свой телефон в базе доступа пользователей через администратора шлагбаума.
     </div>
+
+    <!-- СЕКЦИЯ 1: БЕСПЛАТНЫЙ ДОСТУП -->
+    <h2>1. Бесплатный доступ (разовый)</h2>
+    <p>По Положению о доступе во двор бесплатный въезд доступен всем собственникам и жителям по разовому пропуску через робота-диспетчера. Он может быть использован для въезда такси, заказа крупногабаритных доставок или автомобилей гостей, при этом собственник (житель) несет ответственность за соблюдение такими автомобилями правил, оговоренных в Положении.</p>
+    
+    <div class="info-note">
+        ℹ️ <b>Ограничение:</b> не более <b>100 пропусков в год</b> (в рамках бесплатного доступа).
+    </div>
+
+    <p><b>Проезд осуществляется в следующем порядке:</b></p>
+    
+    <div class="step-container">
+        <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-text">С зарегистрированного телефонного номера пользователь звонит на номер робота-диспетчера <br><a href="tel:+74951365262" class="link">+7 495 136 52 62</a>.</div>
+        </div>
+        <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-text">Следуя подсказкам голосового меню, выбирает количество пропусков и срок их действия. <br><i>(Разово можно заказать до 4 пропусков сроком действия 2 суток).</i></div>
+        </div>
+        <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-text">Одноразовый код, который продиктует робот, необходимо записать и передать тому, кто будет въезжать.</div>
+        </div>
+        <div class="step-item">
+            <div class="step-num">4</div>
+            <div class="step-text">Для проезда нужно набрать код на кодонаборной панели на стойке шлагбаума. После проезда разовый пропуск будет использован.</div>
+        </div>
+    </div>
+
+    <div class="warning-note">
+        ⚠️ Пропуск действует на <b>1 поднятие</b> шлагбаума. Для въезда и выезда потребуется 2 пропуска.
+    </div>
+
+    <!-- СЕКЦИЯ 2: ДЛЯ ОПЛАТИВШИХ -->
+    <h2 style="margin-top: 40px;">2. Доступ для оплативших</h2>
+    <p>Для жителей, оплативших установку и диспетчеризацию, доступны дополнительные способы открытия:</p>
+
+    <div class="method-grid">
+        <!-- Метод 1: Звонок -->
+        <div class="method-card">
+            <h3>📞 Звонок с телефона</h3>
+            <p>Позвоните на специальный телефонный номер с зарегистрированного в базе номера. Звонок автоматически сбросится, а шлагбаум откроется. <br><i>Номер можно уточнить у администратора шлагбаума.</i></p>
+        </div>
+
+        <!-- Метод 2: Приложение -->
+        <div class="method-card">
+            <h3>📱 Мобильное приложение</h3>
+            <p>Скачайте приложение и войдите через зарегистрированный номер телефона. Также в приложении доступен заказ разовых пропусков.</p>
+            <div class="qr-placeholder">
+                <div class="qr-box">QR Google Play</div>
+                <div class="qr-box">QR App Store</div>
+            </div>
+        </div>
+
+        <!-- Метод 3: Телеграм -->
+        <div class="method-card">
+            <h3>💬 Бот в Telegram</h3>
+            <p>Добавьте бота <a href="https://t.me/intelpark_bot" target="_blank" class="link">@intelpark_bot</a> и следуйте инструкциям. Также в боте доступен заказ разовых пропусков.</p>
+        </div>
+
+        <!-- Метод 4: Алиса -->
+        <div class="method-card">
+            <h3>🗣 Яндекс.Алиса</h3>
+            <p>Скажите любому устройству с Алисой:<br><b>«Алиса, запусти навык управления шлагбаумом»</b>.</p>
+        </div>
+    </div>
+
 </div>
 </body>
 </html>
