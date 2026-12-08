@@ -3,23 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Общая информация | Наш дом 77/2</title>
+    <title>Общая информация о шлагбауме | Наш дом 77/2</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.55; color: #333; margin: 0; background-color: #f4f7f6; font-size: 16px; }
-        .container { max-width: 600px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; }
-        .back-link { display: inline-block; margin-bottom: 20px; color: #7f8c8d; text-decoration: none; font-size: 15px; font-weight: bold; }
+        /* ---------- Базовые стили (шрифт Verdana) ---------- */
+        body { font-family: Verdana, Geneva, Tahoma, sans-serif; line-height: 1.5; color: #333; margin: 0; background-color: #f4f7f6; font-size: 14px; }
+        
+        /* Контейнер (с position: relative для фоновой рамки) */
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; position: relative; }
+        
+        /* ========================================= */
+        /* РАМКА А4 (Временная)                      */
+        /* ========================================= */
+        .a4-guide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 1131px;
+            border: 2px dashed #d0d0d0;
+            background-color: #fafafa;
+            z-index: 0;
+            pointer-events: none;
+            box-sizing: border-box;
+        }
+        
+        .content { position: relative; z-index: 1; }
+        /* ========================================= */
+
+        .back-link { display: inline-block; margin-bottom: 20px; color: #7f8c8d; text-decoration: none; font-size: 14px; font-weight: bold; }
         .back-link:hover { color: #27ae60; }
-        h1 { font-size: 22px; color: #1a252f; margin-bottom: 20px; border-bottom: 2px solid #27ae60; padding-bottom: 10px; }
-        .placeholder { background: #f9f9f9; padding: 20px; border-radius: 10px; border: 1px dashed #ccc; color: #666; text-align: center; }
+        
+        /* Заголовки */
+        h1 { font-size: 32px; color: #1a252f; margin-bottom: 20px; text-align: left; line-height: 1.25; font-weight: bold; }
+        h2 { font-size: 24px; color: #1a252f; margin: 40px 0 15px 0; border-bottom: 2px solid #27ae60; padding-bottom: 8px; font-weight: bold; }
+        h3 { font-size: 18px; color: #1a252f; margin: 0; font-weight: bold; }
+        
+        p { margin-bottom: 12px; text-align: justify; font-size: 14px; }
+
+        /* Ссылки на документы */
+        .doc-link { color: #27ae60; font-weight: bold; text-decoration: underline; }
+        .doc-link:hover { color: #1b5e20; }
+
+        /* Списки */
+        ul { padding-left: 20px; margin-bottom: 15px; font-size: 14px; }
+        li { margin-bottom: 8px; text-align: justify; }
+
+        /* Карточка оператора */
+        .operator-card {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        /* Блок "А если не хочу платить" */
+        .no-pay-block {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* Подпись внизу */
+        .footer-signature {
+            text-align: center;
+            font-size: 13px;
+            color: #7f8c8d;
+            margin-top: 40px;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        /* Адаптация для узких экранов (iPhone) */
+        @media screen and (max-width: 650px) {
+            .a4-guide { display: none; }
+            h1 { font-size: 26px; }
+            h2 { font-size: 20px; }
+        }
     </style>
 </head>
 <body>
 <div class="container">
-    <a href="alt_index.html" class="back-link">← На главную</a>
-    <h1>Общая информация о шлагбауме</h1>
-    
-    <div class="placeholder">
-        Здесь будет размещен текст о проекте, ссылки на смету, протокол ОСС и другую документацию.
+    <div class="a4-guide"></div>
+
+    <div class="content">
+        <a href="alt_index.html" class="back-link">← На главную</a>
+        
+        <h1>Общая информация о шлагбауме</h1>
+
+        <p><b>Уважаемые собственники!</b> Во исполнение решения Общего собрания собственников (<a href="oss_no_personal.pdf" target="_blank" class="doc-link">Протокол от 21.06.2026</a>, доступен в ГИС ЖКХ), согласованного советом депутатов муниципального округа Гагаринский (<a href="https://www.gagarinskoe.com/netcat_files/390/488/h_7a5f090f68bea0509223b566242ed9b0" target="_blank" class="doc-link">Решение от 15.10.2026 № 65-4</a>), при въезде на придомовую территорию установлен шлагбаум.</p>
+        
+        <p>Оплата покупки, установки, ремонта и диспетчеризации производится на средства жителей дома, добровольно желающих принять участие в проекте.</p>
+
+        <!-- Оператор -->
+        <div class="operator-card">
+            <h3>Оператором шлагбаума выбран:<br><a href="https://intelpark.ru/" target="_blank" class="doc-link">ООО «Интеллект-парк»</a></h3>
+        </div>
+
+        <!-- А если не хочу платить -->
+        <h2>🚗 А если я не хочу платить за установку?</h2>
+        <div class="no-pay-block">
+            <!-- Добавленная строка -->
+            <p>Оплата исключительно добровольная. Более того:</p>
+            <!-- Существующий текст -->
+            <p>Согласно утвержденному <a href="rules.pdf" target="_blank" class="doc-link">Положению о доступе во двор</a>, собственники, отказавшиеся платить целевой взнос, пользуются шлагбаумом бесплатно, но с ограничениями:</p>
+            <ul>
+                <li>Въезд только по заказу разового пропуска.</li>
+                <li>Не более 100 таких заездов в год на квартиру.</li>
+            </ul>
+        </div>
+
+        <!-- Подпись -->
+        <div class="footer-signature">
+            Председатель инициативной группы <b>Дмитрий Мигунов</b>, +7 931 121-16-67
+        </div>
+
     </div>
 </div>
 </body>
