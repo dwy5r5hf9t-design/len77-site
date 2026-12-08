@@ -8,30 +8,11 @@
         /* ---------- Базовые стили (шрифт Verdana) ---------- */
         body { font-family: Verdana, Geneva, Tahoma, sans-serif; line-height: 1.5; color: #333; margin: 0; background-color: #f4f7f6; font-size: 14px; }
         
-        /* Контейнер (с position: relative для фоновой рамки) */
-        .container { max-width: 800px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; position: relative; }
+        /* Контейнер */
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; }
         
-        /* ========================================= */
-        /* РАМКА А4 (Временная)                      */
-        /* ========================================= */
-        .a4-guide {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 1131px;
-            border: 2px dashed #d0d0d0;
-            background-color: #fafafa;
-            z-index: 0;
-            pointer-events: none;
-            box-sizing: border-box;
-        }
-        
-        .content { position: relative; z-index: 1; }
-        /* ========================================= */
-
         .back-link { display: inline-block; margin-bottom: 20px; color: #7f8c8d; text-decoration: none; font-size: 14px; font-weight: bold; }
-        .back-link:hover { color: #27ae60; }
+        .back-link:hover { color: #0033cc; }
         
         /* Заголовки */
         h1 { font-size: 32px; color: #1a252f; margin-bottom: 20px; text-align: left; line-height: 1.25; font-weight: bold; }
@@ -40,9 +21,16 @@
         
         p { margin-bottom: 12px; text-align: justify; font-size: 14px; }
 
-        /* Ссылки на документы */
-        .doc-link { color: #27ae60; font-weight: bold; text-decoration: underline; }
-        .doc-link:hover { color: #1b5e20; }
+        /* Обращение по центру */
+        .greeting {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        /* Ссылки на документы (насыщенный синий) */
+        .doc-link { color: #0033cc; font-weight: bold; text-decoration: underline; }
+        .doc-link:hover { color: #001a80; }
 
         /* Списки */
         ul { padding-left: 20px; margin-bottom: 15px; font-size: 14px; }
@@ -67,6 +55,31 @@
             margin-top: 20px;
         }
 
+        /* Инфо-блок с крупным текстом (синий) */
+        .big-info-block {
+            background: #e8f4f8; 
+            border: 2px solid #2980b9; 
+            border-radius: 12px;
+            padding: 25px 20px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        .big-info-block p {
+            font-size: 20px;
+            line-height: 1.4;
+            color: #1a252f; 
+            font-weight: bold;
+            margin: 0;
+            text-align: center;
+        }
+        .big-info-block a {
+            color: #0033cc; 
+            text-decoration: underline;
+        }
+        .big-info-block a:hover {
+            color: #001a80;
+        }
+
         /* Подпись внизу */
         .footer-signature {
             text-align: center;
@@ -79,22 +92,24 @@
 
         /* Адаптация для узких экранов (iPhone) */
         @media screen and (max-width: 650px) {
-            .a4-guide { display: none; }
             h1 { font-size: 26px; }
             h2 { font-size: 20px; }
+            .big-info-block p { font-size: 18px; }
         }
     </style>
 </head>
 <body>
 <div class="container">
-    <div class="a4-guide"></div>
-
     <div class="content">
         <a href="alt_index.html" class="back-link">← На главную</a>
         
         <h1>Общая информация о шлагбауме</h1>
 
-        <p><b>Уважаемые собственники!</b> Во исполнение решения Общего собрания собственников (<a href="oss_no_personal.pdf" target="_blank" class="doc-link">Протокол от 21.06.2026</a>, доступен в ГИС ЖКХ), согласованного советом депутатов муниципального округа Гагаринский (<a href="https://www.gagarinskoe.com/netcat_files/390/488/h_7a5f090f68bea0509223b566242ed9b0" target="_blank" class="doc-link">Решение от 15.10.2026 № 65-4</a>), при въезде на придомовую территорию установлен шлагбаум.</p>
+        <!-- Обращение по центру -->
+        <p class="greeting"><b>Уважаемые собственники!</b></p>
+        
+        <!-- Продолжение текста -->
+        <p>Во исполнение решения Общего собрания собственников (<a href="oss_no_personal.pdf" target="_blank" class="doc-link">Протокол от 21.06.2026</a>, доступен в ГИС ЖКХ), согласованного советом депутатов муниципального округа Гагаринский (<a href="https://www.gagarinskoe.com/netcat_files/390/488/h_7a5f090f68bea0509223b566242ed9b0" target="_blank" class="doc-link">Решение от 15.10.2026 № 65-4</a>), при въезде на придомовую территорию установлен шлагбаум.</p>
         
         <p>Оплата покупки, установки, ремонта и диспетчеризации производится на средства жителей дома, добровольно желающих принять участие в проекте.</p>
 
@@ -106,14 +121,17 @@
         <!-- А если не хочу платить -->
         <h2>🚗 А если я не хочу платить за установку?</h2>
         <div class="no-pay-block">
-            <!-- Добавленная строка -->
             <p>Оплата исключительно добровольная. Более того:</p>
-            <!-- Существующий текст -->
             <p>Согласно утвержденному <a href="rules.pdf" target="_blank" class="doc-link">Положению о доступе во двор</a>, собственники, отказавшиеся платить целевой взнос, пользуются шлагбаумом бесплатно, но с ограничениями:</p>
             <ul>
                 <li>Въезд только по заказу разового пропуска.</li>
                 <li>Не более 100 таких заездов в год на квартиру.</li>
             </ul>
+        </div>
+
+        <!-- БОЛЬШОЙ ИНФО-БЛОК -->
+        <div class="big-info-block">
+            <p>Со всей актуальной информацией по шлагбауму можно ознакомиться на странице в интернете <a href="https://len77.ru" target="_blank">LEN77.ru</a></p>
         </div>
 
         <!-- Подпись -->
