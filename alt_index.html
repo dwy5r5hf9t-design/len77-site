@@ -21,8 +21,14 @@
         .news-card h2 { font-size: 22px; color: #1a252f; margin: 0 0 10px 0; text-align: center; }
         .news-card p { font-size: 16px; color: #444; margin-bottom: 20px; text-align: center; }
         
-        /* Сетка кнопок (теперь в одну колонку и крупнее) */
-        .btn-grid { display: flex; flex-direction: column; gap: 12px; }
+        /* Сетка кнопок (в один ряд слева направо) */
+        .btn-grid { 
+            display: flex; 
+            flex-direction: row; 
+            flex-wrap: wrap; 
+            gap: 12px; 
+            justify-content: flex-start; 
+        }
         .btn-link { 
             display: flex; 
             align-items: center; 
@@ -31,12 +37,14 @@
             background: #fff; 
             color: #1a252f; 
             border: 1px solid #ccc; 
-            padding: 18px 15px; 
+            padding: 14px 18px; 
             border-radius: 10px; 
             text-decoration: none; 
             font-weight: bold; 
             font-size: 16px;
             transition: all 0.2s;
+            flex: 1 1 auto; /* Кнопки занимают доступное место, но могут переноситься */
+            min-width: 160px; /* Минимальная ширина, чтобы текст не сжимался */
         }
         .btn-link:hover { border-color: #27ae60; color: #27ae60; background: #f4fbf7; }
         
@@ -53,20 +61,20 @@
     </div>
 
     <div class="welcome-text">
-        Добро пожаловать на официальный сайт жителей нашего дома! 
+        Добро пожаловать на страницу жителей нашего дома! 
         Здесь мы публикуем важные новости, голосования и полезную информацию для комфортной жизни.
     </div>
 
     <!-- БЛОК НОВОСТИ / РАЗДЕЛА -->
     <div class="news-card">
-        <h2>🚧 Все о шлагбауме</h2>
+        <h2>🚧 Всё о шлагбауме</h2>
         <p>Выберите интересующий вас раздел</p>
         
         <div class="btn-grid">
             <a href="shlag_about.html" class="btn-link">ℹ️ Общая информация</a>
+            <a href="shlag_access.html" class="btn-link">📝 Как получить доступ?</a>
             <a href="shlag_paying.html" class="btn-link">💳 Как оплатить?</a>
-            <a href="shlag_using.html" class="btn-link">📱 Как пользоваться</a>
-            <a href="shlag_access.html" class="btn-link">📝 Оформить доступ</a>
+            <a href="shlag_using.html" class="btn-link">📱 Как пользоваться?</a>
         </div>
     </div>
 
