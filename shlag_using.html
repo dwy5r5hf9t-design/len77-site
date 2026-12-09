@@ -143,6 +143,8 @@
             gap: 8px;
             flex-shrink: 0;
         }
+        
+        /* Стили для заглушки и картинки QR */
         .qr-box { 
             width: 60px; 
             height: 60px; 
@@ -156,6 +158,15 @@
             color: #999; 
             text-align: center; 
             font-weight: bold; 
+        }
+        
+        /* Стиль для самой картинки */
+        .qr-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+            object-fit: contain;
         }
 
         /* Ссылки */
@@ -181,10 +192,9 @@
                 justify-content: center;
                 margin-top: 10px;
             }
-            .qr-box {
+            .qr-box, .qr-img {
                 width: 70px;
                 height: 70px;
-                font-size: 10px;
             }
         }
     </style>
@@ -192,7 +202,6 @@
 <body>
 <div class="container">
     <div class="content">
-        <!-- Исправленная ссылка -->
         <a href="index.html" class="back-link">← На главную</a>
         
         <h1>Как открыть шлагбаум?</h1>
@@ -258,7 +267,9 @@
                         Скачайте приложение и войдите через зарегистрированный номер телефона. Также в приложении доступен заказ разовых пропусков.
                     </div>
                     <div class="qr-vertical">
-                        <div class="qr-box">Google Play</div>
+                        <!-- Заменили заглушку на картинку -->
+                        <img src="qr_google.png" alt="Google Play" class="qr-img">
+                        <!-- Вторая заглушка пока остается -->
                         <div class="qr-box">App Store</div>
                     </div>
                 </div>
