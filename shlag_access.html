@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Как открыть шлагбаум? | Наш дом 77/2</title>
+    <title>Как оформить доступ | Наш дом 77/2</title>
     <style>
         /* ---------- Базовые стили (шрифт Verdana) ---------- */
         body { font-family: Verdana, Geneva, Tahoma, sans-serif; line-height: 1.5; color: #333; margin: 0; background-color: #f4f7f6; font-size: 14px; }
@@ -16,279 +16,174 @@
         
         /* Заголовки */
         h1 { font-size: 32px; color: #1a252f; margin-bottom: 20px; text-align: left; line-height: 1.25; font-weight: bold; }
-        h2 { font-size: 24px; color: #1a252f; margin: 45px 0 15px 0; border-bottom: 2px solid #27ae60; padding-bottom: 8px; font-weight: bold; }
+        h2 { font-size: 20px; color: #1a252f; margin: 35px 0 15px 0; border-bottom: 2px solid #27ae60; padding-bottom: 8px; font-weight: bold; }
         
         p { margin-bottom: 12px; text-align: justify; font-size: 14px; }
 
-        /* Контейнер для двух дисклеймеров сверху */
-        .dual-notes {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-            margin: 20px 0;
-        }
-
-        .success-note {
-            background: #e8f5e9;
-            border-left: 5px solid #27ae60;
-            color: #1b5e20;
-            padding: 12px;
-            border-radius: 6px;
-            font-size: 14px;
-            text-align: justify;
-        }
-
-        .warning-note {
-            background: #ffebee;
-            border-left: 5px solid #c62828;
-            color: #c62828;
-            padding: 12px;
-            border-radius: 6px;
-            font-size: 14px;
-            text-align: justify;
-        }
-
-        /* Сетка 5 шагов */
-        .steps-grid {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 10px;
-            margin: 20px 0 10px 0;
-        }
-
-        .step-card {
-            background: #fff;
-            border: 1px solid #ccc;
-            border-radius: 8px;
-            padding: 12px;
-            font-size: 13px;
-            text-align: left;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .step-num {
-            font-weight: bold;
-            margin-right: 4px;
-        }
-
-        .phone-number {
-            display: block;
-            font-size: 15px;
-            font-weight: bold;
-            color: #000000;
-            text-decoration: none;
-            text-align: center;
-            margin-top: 8px;
-            white-space: nowrap;
-        }
-        .phone-number:hover { text-decoration: underline; }
-
-        /* Сетка дисклеймеров под шагами */
-        .notes-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-            margin-bottom: 30px;
-        }
-
-        .blue-note {
-            background: #e8f4f8;
-            color: #1a252f;
-            padding: 12px;
-            border-radius: 6px;
-            font-size: 13px;
-            text-align: justify;
-            border-left: 5px solid #2980b9;
-        }
-
-        .red-note {
-            background: #ffebee;
-            color: #c62828;
-            padding: 12px;
-            border-radius: 6px;
-            font-size: 13px;
-            text-align: justify;
-            border-left: 5px solid #c62828;
-        }
-
-        /* Сетка для Расширенного доступа (2 колонки) */
-        .methods-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-            margin-top: 15px;
-        }
-        
-        .method-title {
-            font-weight: bold;
-            color: #1a252f;
-            margin-bottom: 6px;
-            font-size: 14px;
-        }
-
-        /* Раскладка для карточки с приложением */
-        .app-layout {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-        }
-        .app-text {
-            flex: 1;
-        }
-        .qr-vertical {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            flex-shrink: 0;
-        }
-        
-        /* Стили для заглушки и картинки QR */
-        .qr-box { 
-            width: 60px; 
-            height: 60px; 
-            background: #f4f4f4; 
-            border: 2px dashed #ccc; 
-            border-radius: 8px; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            font-size: 9px; 
-            color: #999; 
-            text-align: center; 
-            font-weight: bold; 
-        }
-        
-        /* Стиль для самой картинки */
-        .qr-img {
-            width: 60px;
-            height: 60px;
-            border-radius: 8px;
-            border: 1px solid #eee;
-            object-fit: contain;
-        }
-
-        /* Ссылки */
+        /* Ссылки (насыщенный синий) */
         a.link { color: #0033cc; font-weight: bold; text-decoration: underline; }
         a.link:hover { color: #001a80; }
 
+        /* ========================================= */
+        /* Блоки администраторов                     */
+        /* ========================================= */
+        .admins-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Две колонки */
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .admin-card {
+            background: #f4fbf7;
+            border: 2px solid #27ae60;
+            border-radius: 12px;
+            padding: 20px 15px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Увеличенные шрифты в карточках админов */
+        .admin-title {
+            font-size: 18px; 
+            font-weight: bold;
+            color: #1b5e20;
+            margin-bottom: 10px;
+        }
+
+        .admin-name {
+            font-size: 17px; 
+            font-weight: bold;
+            color: #1a252f;
+            margin-bottom: 6px;
+        }
+
+        .admin-phone {
+            font-size: 20px; 
+            font-weight: bold;
+            color: #0033cc;
+            text-decoration: none;
+            margin-top: auto;
+            padding-top: 12px;
+            white-space: nowrap;
+        }
+        .admin-phone:hover { text-decoration: underline; }
+
+        /* Инфо-блок про доступ */
+        .info-note {
+            background: #e8f4f8;
+            border-left: 5px solid #2980b9;
+            color: #1a252f;
+            padding: 12px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-size: 14px;
+            text-align: justify;
+        }
+
+        /* ========================================= */
+        /* Шаблон СМС                                */
+        /* ========================================= */
+        .sms-template {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .sms-template ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .sms-template li {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        /* ========================================= */
+        /* Примеры СМС (в стиле обычного текста)     */
+        /* ========================================= */
+        .examples-text {
+            margin: 15px 0;
+        }
+        .examples-text p {
+            font-style: italic;
+            color: #444;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
         /* Адаптация для узких экранов (iPhone) */
         @media screen and (max-width: 650px) {
-            .steps-grid { grid-template-columns: 1fr; }
-            .notes-grid { grid-template-columns: 1fr; }
-            .dual-notes { grid-template-columns: 1fr; }
-            .methods-grid { grid-template-columns: 1fr; }
-            .step-card { font-size: 14px; }
+            .admins-grid { grid-template-columns: 1fr; }
             h1 { font-size: 26px; }
-            h2 { font-size: 20px; }
-            
-            .app-layout {
-                flex-direction: column;
-                align-items: stretch;
-            }
-            .qr-vertical {
-                flex-direction: row;
-                justify-content: center;
-                margin-top: 10px;
-            }
-            .qr-box, .qr-img {
-                width: 70px;
-                height: 70px;
-            }
+            h2 { font-size: 18px; }
         }
     </style>
 </head>
 <body>
 <div class="container">
     <div class="content">
+        <!-- Исправленная ссылка -->
         <a href="index.html" class="back-link">← На главную</a>
         
-        <h1>Как открыть шлагбаум?</h1>
+        <h1>Как оформить доступ?</h1>
 
-        <div class="dual-notes">
-            <div class="success-note">
-                Каждый собственник (житель) дома разово вносит свой телефон в базу доступа.
+        <h2>Ваш телефонный номер — это ключ к шлагбауму.</h2>
+        
+        <p>На одну квартиру можно зарегистрировать номеров не более, чем у этой квартиры собственников и жителей, проживающих на законных основаниях.</p>
+        
+        <p>Вносить, корректировать, заменять или удалять номера из базы могут <b>только Администраторы шлагбаума</b> (выбраны из числа жителей дома).</p>
+
+        <!-- Наши администраторы -->
+        <h2>Наши Администраторы</h2>
+        
+        <div class="admins-grid">
+            <div class="admin-card">
+                <div class="admin-title">1 подъезд</div>
+                <div class="admin-name">Илья (кв. 238)</div>
+                <a href="tel:+79037170808" class="admin-phone">+7 (903) 717-08-08</a>
             </div>
-            <div class="warning-note">
-                Если телефона жителя в базе нет, - <b>шлагбаум он не откроет</b>.
+            
+            <div class="admin-card">
+                <div class="admin-title">2 подъезд</div>
+                <div class="admin-name">Анастасия (кв. 321)</div>
+                <a href="tel:+79168310301" class="admin-phone">+7 (916) 831-03-01</a>
             </div>
         </div>
 
-        <h2>1. Бесплатный доступ (разовые пропуска)</h2>
-        
-        <p>Разовый пропуск предназначен для въезда гостей, такси, автомобильной доставки. Водителю необходимо передать разовый код для ввода при въезде (по аналогии с кодом от домофона). Спецслужбам (скорая, пожарная...) пропуск не требуется, они въезжают свободно.</p>
-        
-        <p><b>Как пользоваться:</b></p>
-        
-        <div class="steps-grid">
-            <div class="step-card">
-                <div><span class="step-num">1.</span> С телефона жителя позвонить на номер робота-диспетчера:</div>
-                <a href="tel:+74951365262" class="phone-number">8(495)136-52-62</a>
-            </div>
-            <div class="step-card">
-                <div><span class="step-num">2.</span> В голосовом меню выбрать необходимое количество пропусков и срок их действия.</div>
-            </div>
-            <div class="step-card">
-                <div><span class="step-num">3.</span> Записать код и передать его тому, кто будет въезжать под шлагбаум.</div>
-            </div>
-            <div class="step-card">
-                <div><span class="step-num">4.</span> Для проезда набрать код на кодонаборной панели на стойке шлагбаума.</div>
-            </div>
-            <div class="step-card">
-                <div><span class="step-num">5.</span> После проезда разовый пропуск считается использованным.</div>
-            </div>
+        <div class="info-note">
+            ℹ️ Оба администратора видят и могут корректировать всю базу по обоим подъездам, а также видят наличие и статусы по оплате.
         </div>
 
-        <div class="notes-grid">
-            <div class="blue-note">
-                Одновременно можно заказать <b>до 4 пропусков</b> длительностью <b>до 2 суток с момента заказа</b>.
-            </div>
-            <div class="red-note">
-                Пропуск поднимает шлагбаум <b>1 раз</b>. Для въезда и выезда нужно заказать <b>2 пропуска</b>.
-            </div>
-        </div>
-
-        <h2>2. Расширенный доступ</h2>
+        <!-- Как подать заявку -->
+        <h2>Как подать заявку на добавление номера</h2>
         
-        <p>Для жителей, оплативших установку и диспетчеризацию, доступны дополнительные способы открытия:</p>
+        <p>Чтобы инициировать внесение телефонного номера в базу, необходимо направить Администратору <b>СМС-сообщение</b> (по одному сообщению за раз).</p>
 
-        <div class="methods-grid">
-            
-            <div class="step-card">
-                <div class="method-title">1. Звонок с телефона</div>
-                <div>Позвоните на специальный телефонный номер с зарегистрированного в базе номера. Звонок автоматически сбросится, а шлагбаум откроется. <i>(Номер можно уточнить у администратора шлагбаума).</i></div>
-            </div>
-            
-            <div class="step-card">
-                <div class="method-title">2. Мобильное приложение</div>
-                <div class="app-layout">
-                    <div class="app-text">
-                        Скачайте приложение и войдите через зарегистрированный номер телефона. Также в приложении доступен заказ разовых пропусков.
-                    </div>
-                    <div class="qr-vertical">
-                        <!-- Заменили заглушку на картинку -->
-                        <img src="qr_google.png" alt="Google Play" class="qr-img">
-                        <!-- Вторая заглушка пока остается -->
-                        <div class="qr-box">App Store</div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="step-card">
-                <div class="method-title">3. Telegram-бот</div>
-                <div>Добавьте бота <a href="https://t.me/intelpark_bot" target="_blank" class="link">@intelpark_bot</a> и следуйте инструкциям. Также в боте доступен заказ разовых пропусков.</div>
-            </div>
-            
-            <div class="step-card">
-                <div class="method-title">4. Яндекс.Алиса</div>
-                <div>Скажите любому устройству с Алисой: «Алиса, запусти навык управления шлагбаумом».</div>
-            </div>
-
+        <p>В сообщении обязательно укажите:</p>
+        <div class="sms-template">
+            <ul>
+                <li>Номер квартиры</li>
+                <li>Имя и первую букву фамилии (для проверки)</li>
+                <li>Статус: «собственник» или «житель» (чтобы было понятно, чей телефон и как его проверять)</li>
+                <li>Связь с собственником (родственник, арендатор и др.)</li>
+                <li>Номер телефона для включения в базу</li>
+                <li>[если есть авто] номер авто (для понимания местных / заезжих автомобилей)</li>
+            </ul>
         </div>
 
-        <div style="font-size: 12px; color: #7f8c8d; margin-top: 25px; text-align: justify;">
-            Дополнительные способы открытия (по номерам, по меткам) при запуске шлагбаума не использовались для снижения цены оборудования. К расширению списка можно вернуться по опыту 6-12 месяцев эксплуатации.
+        <p>Администратор проверит информацию и может запросить уточнения. Если всё в порядке — номер будет внесен, и вам об этом сообщат.</p>
+
+        <p><b>Важно для жителей (не собственников):</b> вам необходимо самостоятельно получить согласие собственника на включение вашего номера в базу. Также у вас могут запросить подтверждение проживания в доме.</p>
+
+        <!-- Примеры -->
+        <h2>Примеры правильных сообщений</h2>
+        <div class="examples-text">
+            <p>«Добрый день. Квартира 339, Андрей П., собственник, 8(925)123 12 32»</p>
+            <p>«Квартира 339, Ирина С., собственник, 8(978)123 45 67, авто Х000ХХ00»</p>
+            <p>«339 кв., Оксана У., житель (арендатор), 8(978)123 67 67, без авто»</p>
         </div>
 
     </div>
