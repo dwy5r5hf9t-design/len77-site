@@ -16,7 +16,31 @@
         /* Приветствие */
         .welcome-text { font-size: 16px; color: #333; margin-bottom: 25px; text-align: justify; }
         
-        /* Новость */
+        /* Блок с новостью (синий) */
+        .news-alert-card { 
+            background: #e8f4f8; 
+            border: 2px solid #2980b9; 
+            border-radius: 14px; 
+            padding: 20px; 
+            margin-bottom: 25px; 
+        }
+        .news-alert-card h2 { 
+            font-size: 22px; 
+            color: #1a252f; 
+            margin: 0 0 15px 0; 
+            text-align: center; 
+        }
+        .news-alert-card p { 
+            font-size: 15px; 
+            color: #333; 
+            margin-bottom: 10px; 
+            text-align: justify; 
+        }
+        .news-alert-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Блок с кнопками (зеленый) */
         .news-card { background: #f4fbf7; border: 2px solid #27ae60; border-radius: 14px; padding: 20px; margin-bottom: 25px; }
         .news-card h2 { font-size: 22px; color: #1a252f; margin: 0 0 10px 0; text-align: center; }
         .news-card p { font-size: 16px; color: #444; margin-bottom: 20px; text-align: center; }
@@ -43,8 +67,8 @@
             font-weight: bold; 
             font-size: 16px;
             transition: all 0.2s;
-            flex: 1 1 auto; /* Кнопки занимают доступное место, но могут переноситься */
-            min-width: 160px; /* Минимальная ширина, чтобы текст не сжимался */
+            flex: 1 1 auto; 
+            min-width: 160px; 
         }
         .btn-link:hover { border-color: #27ae60; color: #27ae60; background: #f4fbf7; }
         
@@ -65,7 +89,16 @@
         Здесь мы публикуем важные новости, голосования и полезную информацию для комфортной жизни.
     </div>
 
-    <!-- БЛОК НОВОСТИ / РАЗДЕЛА -->
+    <!-- НОВЫЙ БЛОК С НОВОСТЬЮ -->
+    <div class="news-alert-card">
+        <h2>📢 Запуск шлагбаума</h2>
+        <p><b>Шлагбаум планируем запустить утром субботы 12 декабря.</b></p>
+        <p>Первую неделю будет предусмотрен «стартовый режим»: работают основные способы открытия + диспетчер открывает всем подряд по нажатию кнопки.</p>
+        <p>Наша задача в первую неделю научиться пользоваться шлагбаумом и собрать телефоны в базу доступа.</p>
+        <p><b>19 декабря шлагбаум запустится в обычном режиме.</b></p>
+    </div>
+
+    <!-- БЛОК С РАЗДЕЛАМИ -->
     <div class="news-card">
         <h2>🚧 Всё о шлагбауме</h2>
         <p>Выберите интересующий вас раздел</p>
