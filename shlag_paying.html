@@ -8,30 +8,11 @@
         /* ---------- Базовые стили (шрифт Verdana) ---------- */
         body { font-family: Verdana, Geneva, Tahoma, sans-serif; line-height: 1.5; color: #333; margin: 0; background-color: #f4f7f6; font-size: 14px; }
         
-        /* Контейнер (с position: relative для фоновой рамки) */
-        .container { max-width: 800px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; position: relative; }
+        /* Контейнер */
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; }
         
-        /* ========================================= */
-        /* РАМКА А4 (Временная)                      */
-        /* ========================================= */
-        .a4-guide {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 1131px;
-            border: 2px dashed #d0d0d0;
-            background-color: #fafafa;
-            z-index: 0;
-            pointer-events: none;
-            box-sizing: border-box;
-        }
-        
-        .content { position: relative; z-index: 1; }
-        /* ========================================= */
-
         .back-link { display: inline-block; margin-bottom: 20px; color: #7f8c8d; text-decoration: none; font-size: 14px; font-weight: bold; }
-        .back-link:hover { color: #27ae60; }
+        .back-link:hover { color: #0033cc; }
         
         /* Заголовки */
         h1 { font-size: 32px; color: #1a252f; margin-bottom: 20px; text-align: left; line-height: 1.25; font-weight: bold; }
@@ -46,7 +27,7 @@
         /* ---------- Карточки оплаты ---------- */
         .pay-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr; /* Две колонки */
+            grid-template-columns: 1fr 1fr;
             gap: 15px;
             margin-top: 20px;
         }
@@ -118,13 +99,12 @@
         .status-btn:hover { background: #f4fbf7; }
 
         /* Ссылки */
-        a.link { color: #27ae60; font-weight: bold; text-decoration: none; }
-        a.link:hover { text-decoration: underline; }
+        a.link { color: #0033cc; font-weight: bold; text-decoration: underline; }
+        a.link:hover { color: #001a80; }
 
         /* Адаптация для узких экранов (iPhone) */
         @media screen and (max-width: 650px) {
             .pay-grid { grid-template-columns: 1fr; }
-            .a4-guide { display: none; }
             h1 { font-size: 26px; }
             h2 { font-size: 20px; }
         }
@@ -132,8 +112,6 @@
 </head>
 <body>
 <div class="container">
-    <div class="a4-guide"></div>
-
     <div class="content">
         <a href="alt_index.html" class="back-link">← На главную</a>
         
@@ -153,7 +131,6 @@
         </p>
 
         <div class="pay-grid">
-            <!-- Платёж №1 -->
             <div class="pay-card">
                 <div class="pay-header">
                     <div class="pay-num">1</div>
@@ -169,7 +146,6 @@
                 </div>
             </div>
 
-            <!-- Платёж №2 -->
             <div class="pay-card">
                 <div class="pay-header">
                     <div class="pay-num">2</div>
@@ -180,7 +156,6 @@
                 <div class="pay-line"><span>Банк:</span><b>Альфа-Банк</b></div>
                 
                 <div class="pay-line">
-                    <!-- Обновленный номер авто -->
                     <span>Сообщение получателю:</span>
                     <b class="red-text">«Диспетчеризация шлагбаума,<br>квартира №ХХХ, авто №Х000ХХ00»</b>
                 </div>
