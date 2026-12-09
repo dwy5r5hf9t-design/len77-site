@@ -6,21 +6,40 @@
     <title>Шпаргалка по долям</title>
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.4; color: #333; margin: 0; background-color: #f4f7f6; font-size: 14px; }
-        .container { max-width: 900px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); min-height: 100vh; }
         
         h1 { text-align: center; color: #1a252f; margin-bottom: 25px; font-size: 22px; }
         
-        /* Сетка для двух таблиц */
+        /* Флекс-контейнер для таблиц (чтобы они были по размеру содержимого) */
         .tables-wrapper {
-            display: grid;
-            grid-template-columns: 1fr 1fr; /* Две колонки */
-            gap: 20px;
-            align-items: start;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center; /* Центрируем таблицы */
+            align-items: flex-start;
+        }
+
+        /* Обертка для каждой таблицы (чтобы добавить тень) */
+        .table-box {
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            overflow: hidden;
         }
 
         /* Стили таблиц */
-        table { width: 100%; border-collapse: collapse; font-size: 13px; }
-        th, td { padding: 6px 8px; text-align: left; border-bottom: 1px solid #eee; }
+        table { width: auto; border-collapse: collapse; font-size: 13px; margin: 0; }
+        
+        /* Ячейки минимальной ширины, текст в одну строку */
+        th, td { 
+            padding: 8px 15px; 
+            text-align: left; 
+            border-bottom: 1px solid #eee; 
+            white-space: nowrap; 
+        }
+        
+        /* Заголовки таблиц */
         th { background: #f9f9f9; font-weight: bold; color: #555; text-transform: uppercase; font-size: 11px; letter-spacing: 0.5px; }
         
         /* Выравнивание колонки с процентами */
@@ -29,13 +48,13 @@
         /* Чередование строк */
         tr:nth-child(even) { background-color: #fafafa; }
         
-        /* Выделение квартир, у которых несколько собственников (визуально чуть заметнее) */
+        /* Выделение квартир */
         td:first-child { font-weight: bold; color: #1a252f; }
 
-        /* Адаптив для телефонов */
+        /* Адаптив для телефонов: в одну колонку */
         @media screen and (max-width: 768px) {
-            .tables-wrapper { grid-template-columns: 1fr; }
-            .container { padding: 15px; }
+            .tables-wrapper { flex-direction: column; align-items: center; }
+            .table-box { width: 100%; overflow-x: auto; } /* Позволяет скроллить таблицу по горизонтали, если она не влезает */
         }
     </style>
 </head>
@@ -46,7 +65,7 @@
     <div class="tables-wrapper">
         
         <!-- ТАБЛИЦА 1: До 260 -->
-        <div>
+        <div class="table-box">
             <table>
                 <thead>
                     <tr>
@@ -153,7 +172,7 @@
         </div>
 
         <!-- ТАБЛИЦА 2: С 261 и далее -->
-        <div>
+        <div class="table-box">
             <table>
                 <thead>
                     <tr>
