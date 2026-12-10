@@ -12,7 +12,7 @@ $priceCar    = 4000;
 // === ХАРДКОД: затраты (пока нет блока expenses в JSON) ===
 $expenses = [
     ["name" => "Установка (аванс)",             "date" => "24.11.26",   "amount" => 108631, "planned" => false],
-    ["name" => "Установка (оплата)",            "date" => "10.12.26",   "amount" => 253473, "planned" => false],
+    ["name" => "Установка (оплата)",            "date" => "10.12.26",   "amount" => 272036, "planned" => false],
     ["name" => "Диспетчеризация до 12.2027", "date" => "19.12.26",   "amount" => 154800, "planned" => true],
 ];
 
